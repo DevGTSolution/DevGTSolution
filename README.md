@@ -19,3 +19,8 @@ I'm an Apple endpoint and client platform engineer focused on Jamf, macOS/iOS ma
 A public collection of sanitized macOS scripts, Jamf Extension Attributes, and Apple endpoint automation examples for real-world device management workflows.
 
 Repo: https://github.com/DevGTSolution/macos-admin-toolkit
+
+## Links
+
+- Website: https://gtsolution.pro
+- LinkedIn: https://www.linkedin.com/in/gabriel-marcelino-a7001539/
