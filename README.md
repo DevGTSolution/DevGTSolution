@@ -1,16 +1,21 @@
-## Hi there 👋
+# Gabriel Marcelino / GT Solution
 
-<!--
-**DevGTSolution/DevGTSolution** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm an Apple endpoint and client platform engineer focused on Jamf, macOS/iOS management, automation, and secure device workflows.
 
-Here are some ideas to get you started:
+## Focus Areas
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Apple endpoint engineering
+- Jamf Pro and Apple MDM
+- macOS, iOS, and iPadOS management
+- shell scripting and automation
+- SwiftDialog-style user workflows
+- endpoint security and compliance
+- practical IT tooling
+
+## Featured Project
+
+### macOS Admin Toolkit
+
+A public collection of sanitized macOS scripts, Jamf Extension Attributes, and Apple endpoint automation examples for real-world device management workflows.
+
+Repo: https://github.com/DevGTSolution/macos-admin-toolkit
